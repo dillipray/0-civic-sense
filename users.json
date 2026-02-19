@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@civicfix.com",
+    "password": "admin123",
+    "role": "admin",
+    "createdAt": "2026-02-18T16:58:27.614Z"
+  },
+  {
+    "id": 1771433968254,
+    "name": "Dillip Ray",
+    "email": "raydillip01@gmail.com",
+    "password": "umaray25oct",
+    "role": "user",
+    "createdAt": "2026-02-18T16:59:28.254Z"
+  }
+]
